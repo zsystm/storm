@@ -9,6 +9,8 @@ setup(
     install_requires=[
         "aiohttp>=3.8.0",
         "asyncio>=3.4.3",
+        "colorama>=0.4.4",
+        "tqdm>=4.62.0",
     ],
     entry_points={
         "console_scripts": [
